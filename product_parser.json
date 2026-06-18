@@ -1,0 +1,4913 @@
+{
+  "catalogEntryView": [
+    {
+      "hasSingleSKU": false,
+      "buyable": "true",
+      "resourceId": "https://www.northerntool.com/search/resources/store/6970/productview/byId/111116",
+      "uniqueID": "111116",
+      "extendedBaseOffer": "false",
+      "name": "Ingersoll Rand Air Impact Wrench, 1in. Drive, 2100 Ft./Lbs. Torque, D-Handle, 6in. Anvil, Model# 2850MAX-6",
+      "shortDescription": "Ingersoll Rand Air Impact Wrench, 1in. Drive, 2100 Ft./Lbs. Torque, D-Handle, 6in. Anvil, Model# 2850MAX-6",
+      "manufacturer": "Ingersoll Rand",
+      "startDate": "2018-04-12T15:46:14.000Z",
+      "catalogEntryTypeCode": "ItemBean",
+      "parentCatalogGroupID": [
+        "10101_2057",
+        "10101_3372",
+        "10101_6010",
+        "10001_1217"
+      ],
+      "extendedOffer": "true",
+      "inventories.715837934.quantity": "88.0",
+      "thumbnailRaw": "/products/664/images/66473.jpg",
+      "thumbnail": "/products/664/images/66473.jpg",
+      "seo": {
+        "href": "/ingersoll-rand-air-impact-wrench-1in-drive-2100-ft-lbs-torque-d-handle-6in-anvil-model-2850max-6-66473"
+      },
+      "partNumber": "66473",
+      "storeID": "6970",
+      "inventories.total.quantity": "88.0",
+      "price": [
+        {
+          "usage": "Display",
+          "description": "L",
+          "currency": "USD",
+          "value": "799.99"
+        },
+        {
+          "usage": "Offer",
+          "contractId": "606",
+          "description": "I",
+          "currency": "USD",
+          "value": "799.99"
+        }
+      ],
+      "attributes": [
+        {
+          "identifier": "stockstatus",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "stockstatus-66473",
+              "sequence": "0.0",
+              "unitID": "second",
+              "value": "S",
+              "uniqueID": "354945"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "stock-status",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1536",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "stocksource",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "stocksource-66473",
+              "sequence": "0.0",
+              "unitID": "warehouse",
+              "value": "warehouse",
+              "uniqueID": "354942"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "stock-source",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1535",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "shipmethod",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "shipmethod-66473",
+              "sequence": "0.0",
+              "unitID": "NA",
+              "value": "NA",
+              "uniqueID": "354947"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "ship-method",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1534",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "prop65",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "prop65-66473",
+              "sequence": "0.0",
+              "unitID": "form",
+              "value": "&quot;Cancer and Reproductive Harm&quot; short form",
+              "uniqueID": "7238910"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "prop65",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1532",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "linetype",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "linetype-66473",
+              "sequence": "0.0",
+              "unitID": "SEC",
+              "value": "S2",
+              "uniqueID": "354948"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "line-type",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1530",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "upc",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "354946",
+              "sequence": "0.0",
+              "value": "663023139647",
+              "uniqueID": "354946"
+            },
+            {
+              "identifier": "9962499",
+              "sequence": "0.0",
+              "value": "2850MAX-6",
+              "uniqueID": "9962499"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "UPC",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1539",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "storestocked",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "storestocked-66473",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "5273773"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "store-stocked",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1538",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "buyable",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "buyable-66473",
+              "sequence": "0.0",
+              "unitID": "yes",
+              "value": "yes",
+              "uniqueID": "354944"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "buyable",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1252",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "sold-at-store",
+          "attribute.natural": "[\"443\",\"7\",\"75\",\"84\",\"79\",\"10\",\"78\",\"3\",\"16\",\"19\",\"72\",\"36\",\"80\",\"52\",\"53\",\"546\",\"550\",\"608\",\"54\",\"65\",\"56\",\"524\",\"609\",\"55\",\"513\",\"660\",\"505\",\"661\",\"655\",\"656\",\"662\",\"515\",\"663\",\"549\",\"620\",\"548\",\"543\",\"460\",\"526\",\"659\",\"416\",\"658\",\"554\",\"615\",\"555\",\"404\",\"525\",\"610\",\"556\",\"537\",\"514\",\"619\",\"611\",\"630\",\"518\",\"406\",\"650\",\"653\",\"470\",\"664\",\"681\",\"538\",\"680\",\"444\",\"540\",\"665\",\"640\",\"481\",\"668\",\"539\",\"631\",\"506\",\"669\",\"670\",\"433\",\"690\",\"672\",\"675\",\"691\",\"674\",\"693\",\"560\",\"673\",\"677\",\"676\",\"632\",\"685\",\"531\",\"679\",\"614\",\"635\",\"621\",\"649\",\"648\",\"646\",\"492\",\"695\",\"482\",\"335\",\"567\",\"569\",\"568\",\"519\",\"618\",\"644\",\"565\",\"617\",\"643\",\"645\",\"647\",\"678\",\"562\",\"457\",\"570\",\"495\",\"581\",\"590\",\"682\",\"564\",\"692\",\"563\",\"580\",\"642\",\"694\",\"622\",\"583\",\"585\",\"623\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "570",
+              "sequence": "0.0",
+              "value": "570",
+              "uniqueID": "6548351"
+            },
+            {
+              "identifier": "495",
+              "sequence": "0.0",
+              "value": "495",
+              "uniqueID": "4048651"
+            },
+            {
+              "identifier": "581",
+              "sequence": "0.0",
+              "value": "581",
+              "uniqueID": "3899951"
+            },
+            {
+              "identifier": "590",
+              "sequence": "0.0",
+              "value": "590",
+              "uniqueID": "4981852"
+            },
+            {
+              "identifier": "682",
+              "sequence": "0.0",
+              "value": "682",
+              "uniqueID": "4981851"
+            },
+            {
+              "identifier": "564",
+              "sequence": "0.0",
+              "value": "564",
+              "uniqueID": "3005151"
+            },
+            {
+              "identifier": "692",
+              "sequence": "0.0",
+              "value": "692",
+              "uniqueID": "3005152"
+            },
+            {
+              "identifier": "563",
+              "sequence": "0.0",
+              "value": "563",
+              "uniqueID": "3005153"
+            },
+            {
+              "identifier": "580",
+              "sequence": "0.0",
+              "value": "580",
+              "uniqueID": "3005155"
+            },
+            {
+              "identifier": "642",
+              "sequence": "0.0",
+              "value": "642",
+              "uniqueID": "3005156"
+            },
+            {
+              "identifier": "694",
+              "sequence": "0.0",
+              "value": "694",
+              "uniqueID": "6316651"
+            },
+            {
+              "identifier": "622",
+              "sequence": "0.0",
+              "value": "622",
+              "uniqueID": "6490751"
+            },
+            {
+              "identifier": "583",
+              "sequence": "0.0",
+              "value": "583",
+              "uniqueID": "6499051"
+            },
+            {
+              "identifier": "585",
+              "sequence": "0.0",
+              "value": "585",
+              "uniqueID": "7351351"
+            },
+            {
+              "identifier": "623",
+              "sequence": "0.0",
+              "value": "623",
+              "uniqueID": "7628251"
+            },
+            {
+              "identifier": "443",
+              "sequence": "1.0",
+              "value": "443",
+              "uniqueID": "1251"
+            },
+            {
+              "identifier": "7",
+              "sequence": "1.0",
+              "value": "7",
+              "uniqueID": "1252"
+            },
+            {
+              "identifier": "75",
+              "sequence": "1.0",
+              "value": "75",
+              "uniqueID": "1253"
+            },
+            {
+              "identifier": "84",
+              "sequence": "1.0",
+              "value": "84",
+              "uniqueID": "1254"
+            },
+            {
+              "identifier": "79",
+              "sequence": "1.0",
+              "value": "79",
+              "uniqueID": "1255"
+            },
+            {
+              "identifier": "10",
+              "sequence": "1.0",
+              "value": "10",
+              "uniqueID": "1256"
+            },
+            {
+              "identifier": "78",
+              "sequence": "1.0",
+              "value": "78",
+              "uniqueID": "1257"
+            },
+            {
+              "identifier": "3",
+              "sequence": "1.0",
+              "value": "3",
+              "uniqueID": "1258"
+            },
+            {
+              "identifier": "16",
+              "sequence": "1.0",
+              "value": "16",
+              "uniqueID": "1259"
+            },
+            {
+              "identifier": "19",
+              "sequence": "1.0",
+              "value": "19",
+              "uniqueID": "1260"
+            },
+            {
+              "identifier": "72",
+              "sequence": "1.0",
+              "value": "72",
+              "uniqueID": "1261"
+            },
+            {
+              "identifier": "36",
+              "sequence": "1.0",
+              "value": "36",
+              "uniqueID": "1262"
+            },
+            {
+              "identifier": "80",
+              "sequence": "1.0",
+              "value": "80",
+              "uniqueID": "1263"
+            },
+            {
+              "identifier": "52",
+              "sequence": "1.0",
+              "value": "52",
+              "uniqueID": "1264"
+            },
+            {
+              "identifier": "53",
+              "sequence": "1.0",
+              "value": "53",
+              "uniqueID": "1265"
+            },
+            {
+              "identifier": "546",
+              "sequence": "1.0",
+              "value": "546",
+              "uniqueID": "1266"
+            },
+            {
+              "identifier": "550",
+              "sequence": "1.0",
+              "value": "550",
+              "uniqueID": "1267"
+            },
+            {
+              "identifier": "608",
+              "sequence": "1.0",
+              "value": "608",
+              "uniqueID": "1268"
+            },
+            {
+              "identifier": "54",
+              "sequence": "1.0",
+              "value": "54",
+              "uniqueID": "1269"
+            },
+            {
+              "identifier": "65",
+              "sequence": "1.0",
+              "value": "65",
+              "uniqueID": "1270"
+            },
+            {
+              "identifier": "56",
+              "sequence": "1.0",
+              "value": "56",
+              "uniqueID": "1271"
+            },
+            {
+              "identifier": "524",
+              "sequence": "1.0",
+              "value": "524",
+              "uniqueID": "1273"
+            },
+            {
+              "identifier": "609",
+              "sequence": "1.0",
+              "value": "609",
+              "uniqueID": "1274"
+            },
+            {
+              "identifier": "55",
+              "sequence": "1.0",
+              "value": "55",
+              "uniqueID": "1275"
+            },
+            {
+              "identifier": "513",
+              "sequence": "1.0",
+              "value": "513",
+              "uniqueID": "1278"
+            },
+            {
+              "identifier": "660",
+              "sequence": "1.0",
+              "value": "660",
+              "uniqueID": "1279"
+            },
+            {
+              "identifier": "505",
+              "sequence": "1.0",
+              "value": "505",
+              "uniqueID": "1280"
+            },
+            {
+              "identifier": "661",
+              "sequence": "1.0",
+              "value": "661",
+              "uniqueID": "1281"
+            },
+            {
+              "identifier": "655",
+              "sequence": "1.0",
+              "value": "655",
+              "uniqueID": "1282"
+            },
+            {
+              "identifier": "656",
+              "sequence": "1.0",
+              "value": "656",
+              "uniqueID": "1283"
+            },
+            {
+              "identifier": "662",
+              "sequence": "1.0",
+              "value": "662",
+              "uniqueID": "1284"
+            },
+            {
+              "identifier": "515",
+              "sequence": "1.0",
+              "value": "515",
+              "uniqueID": "1285"
+            },
+            {
+              "identifier": "663",
+              "sequence": "1.0",
+              "value": "663",
+              "uniqueID": "1287"
+            },
+            {
+              "identifier": "549",
+              "sequence": "1.0",
+              "value": "549",
+              "uniqueID": "1289"
+            },
+            {
+              "identifier": "620",
+              "sequence": "1.0",
+              "value": "620",
+              "uniqueID": "1290"
+            },
+            {
+              "identifier": "548",
+              "sequence": "1.0",
+              "value": "548",
+              "uniqueID": "1291"
+            },
+            {
+              "identifier": "543",
+              "sequence": "1.0",
+              "value": "543",
+              "uniqueID": "1292"
+            },
+            {
+              "identifier": "460",
+              "sequence": "1.0",
+              "value": "460",
+              "uniqueID": "1293"
+            },
+            {
+              "identifier": "526",
+              "sequence": "1.0",
+              "value": "526",
+              "uniqueID": "1294"
+            },
+            {
+              "identifier": "659",
+              "sequence": "1.0",
+              "value": "659",
+              "uniqueID": "1295"
+            },
+            {
+              "identifier": "416",
+              "sequence": "1.0",
+              "value": "416",
+              "uniqueID": "1296"
+            },
+            {
+              "identifier": "658",
+              "sequence": "1.0",
+              "value": "658",
+              "uniqueID": "1297"
+            },
+            {
+              "identifier": "554",
+              "sequence": "1.0",
+              "value": "554",
+              "uniqueID": "1298"
+            },
+            {
+              "identifier": "615",
+              "sequence": "1.0",
+              "value": "615",
+              "uniqueID": "1299"
+            },
+            {
+              "identifier": "555",
+              "sequence": "1.0",
+              "value": "555",
+              "uniqueID": "1300"
+            },
+            {
+              "identifier": "404",
+              "sequence": "1.0",
+              "value": "404",
+              "uniqueID": "1301"
+            },
+            {
+              "identifier": "525",
+              "sequence": "1.0",
+              "value": "525",
+              "uniqueID": "1302"
+            },
+            {
+              "identifier": "610",
+              "sequence": "1.0",
+              "value": "610",
+              "uniqueID": "1303"
+            },
+            {
+              "identifier": "556",
+              "sequence": "1.0",
+              "value": "556",
+              "uniqueID": "1304"
+            },
+            {
+              "identifier": "537",
+              "sequence": "1.0",
+              "value": "537",
+              "uniqueID": "1305"
+            },
+            {
+              "identifier": "514",
+              "sequence": "1.0",
+              "value": "514",
+              "uniqueID": "1306"
+            },
+            {
+              "identifier": "619",
+              "sequence": "1.0",
+              "value": "619",
+              "uniqueID": "1308"
+            },
+            {
+              "identifier": "611",
+              "sequence": "1.0",
+              "value": "611",
+              "uniqueID": "1309"
+            },
+            {
+              "identifier": "630",
+              "sequence": "1.0",
+              "value": "630",
+              "uniqueID": "1310"
+            },
+            {
+              "identifier": "518",
+              "sequence": "1.0",
+              "value": "518",
+              "uniqueID": "1311"
+            },
+            {
+              "identifier": "406",
+              "sequence": "1.0",
+              "value": "406",
+              "uniqueID": "1312"
+            },
+            {
+              "identifier": "650",
+              "sequence": "1.0",
+              "value": "650",
+              "uniqueID": "1313"
+            },
+            {
+              "identifier": "653",
+              "sequence": "1.0",
+              "value": "653",
+              "uniqueID": "1314"
+            },
+            {
+              "identifier": "470",
+              "sequence": "1.0",
+              "value": "470",
+              "uniqueID": "1315"
+            },
+            {
+              "identifier": "664",
+              "sequence": "1.0",
+              "value": "664",
+              "uniqueID": "1316"
+            },
+            {
+              "identifier": "681",
+              "sequence": "1.0",
+              "value": "681",
+              "uniqueID": "1317"
+            },
+            {
+              "identifier": "538",
+              "sequence": "1.0",
+              "value": "538",
+              "uniqueID": "1319"
+            },
+            {
+              "identifier": "680",
+              "sequence": "1.0",
+              "value": "680",
+              "uniqueID": "1321"
+            },
+            {
+              "identifier": "444",
+              "sequence": "1.0",
+              "value": "444",
+              "uniqueID": "1322"
+            },
+            {
+              "identifier": "540",
+              "sequence": "1.0",
+              "value": "540",
+              "uniqueID": "1324"
+            },
+            {
+              "identifier": "665",
+              "sequence": "1.0",
+              "value": "665",
+              "uniqueID": "1325"
+            },
+            {
+              "identifier": "640",
+              "sequence": "1.0",
+              "value": "640",
+              "uniqueID": "1328"
+            },
+            {
+              "identifier": "481",
+              "sequence": "1.0",
+              "value": "481",
+              "uniqueID": "1332"
+            },
+            {
+              "identifier": "668",
+              "sequence": "1.0",
+              "value": "668",
+              "uniqueID": "1335"
+            },
+            {
+              "identifier": "539",
+              "sequence": "1.0",
+              "value": "539",
+              "uniqueID": "1336"
+            },
+            {
+              "identifier": "631",
+              "sequence": "1.0",
+              "value": "631",
+              "uniqueID": "1337"
+            },
+            {
+              "identifier": "506",
+              "sequence": "1.0",
+              "value": "506",
+              "uniqueID": "1338"
+            },
+            {
+              "identifier": "669",
+              "sequence": "1.0",
+              "value": "669",
+              "uniqueID": "1339"
+            },
+            {
+              "identifier": "670",
+              "sequence": "1.0",
+              "value": "670",
+              "uniqueID": "1340"
+            },
+            {
+              "identifier": "433",
+              "sequence": "1.0",
+              "value": "433",
+              "uniqueID": "1341"
+            },
+            {
+              "identifier": "690",
+              "sequence": "1.0",
+              "value": "690",
+              "uniqueID": "1342"
+            },
+            {
+              "identifier": "672",
+              "sequence": "1.0",
+              "value": "672",
+              "uniqueID": "1343"
+            },
+            {
+              "identifier": "675",
+              "sequence": "1.0",
+              "value": "675",
+              "uniqueID": "1344"
+            },
+            {
+              "identifier": "691",
+              "sequence": "1.0",
+              "value": "691",
+              "uniqueID": "1346"
+            },
+            {
+              "identifier": "674",
+              "sequence": "1.0",
+              "value": "674",
+              "uniqueID": "1347"
+            },
+            {
+              "identifier": "693",
+              "sequence": "1.0",
+              "value": "693",
+              "uniqueID": "1348"
+            },
+            {
+              "identifier": "560",
+              "sequence": "1.0",
+              "value": "560",
+              "uniqueID": "1349"
+            },
+            {
+              "identifier": "673",
+              "sequence": "1.0",
+              "value": "673",
+              "uniqueID": "1350"
+            },
+            {
+              "identifier": "677",
+              "sequence": "1.0",
+              "value": "677",
+              "uniqueID": "1351"
+            },
+            {
+              "identifier": "676",
+              "sequence": "1.0",
+              "value": "676",
+              "uniqueID": "1352"
+            },
+            {
+              "identifier": "632",
+              "sequence": "1.0",
+              "value": "632",
+              "uniqueID": "1353"
+            },
+            {
+              "identifier": "685",
+              "sequence": "1.0",
+              "value": "685",
+              "uniqueID": "1354"
+            },
+            {
+              "identifier": "531",
+              "sequence": "1.0",
+              "value": "531",
+              "uniqueID": "1355"
+            },
+            {
+              "identifier": "679",
+              "sequence": "1.0",
+              "value": "679",
+              "uniqueID": "1356"
+            },
+            {
+              "identifier": "614",
+              "sequence": "1.0",
+              "value": "614",
+              "uniqueID": "1357"
+            },
+            {
+              "identifier": "635",
+              "sequence": "1.0",
+              "value": "635",
+              "uniqueID": "1358"
+            },
+            {
+              "identifier": "621",
+              "sequence": "1.0",
+              "value": "621",
+              "uniqueID": "1360"
+            },
+            {
+              "identifier": "649",
+              "sequence": "1.0",
+              "value": "649",
+              "uniqueID": "1361"
+            },
+            {
+              "identifier": "648",
+              "sequence": "1.0",
+              "value": "648",
+              "uniqueID": "1362"
+            },
+            {
+              "identifier": "646",
+              "sequence": "1.0",
+              "value": "646",
+              "uniqueID": "1363"
+            },
+            {
+              "identifier": "492",
+              "sequence": "1.0",
+              "value": "492",
+              "uniqueID": "1364"
+            },
+            {
+              "identifier": "695",
+              "sequence": "1.0",
+              "value": "695",
+              "uniqueID": "1365"
+            },
+            {
+              "identifier": "482",
+              "sequence": "1.0",
+              "value": "482",
+              "uniqueID": "1366"
+            },
+            {
+              "identifier": "335",
+              "sequence": "1.0",
+              "value": "335",
+              "uniqueID": "1368"
+            },
+            {
+              "identifier": "567",
+              "sequence": "1.0",
+              "value": "567",
+              "uniqueID": "1369"
+            },
+            {
+              "identifier": "569",
+              "sequence": "1.0",
+              "value": "569",
+              "uniqueID": "1370"
+            },
+            {
+              "identifier": "568",
+              "sequence": "1.0",
+              "value": "568",
+              "uniqueID": "1371"
+            },
+            {
+              "identifier": "519",
+              "sequence": "1.0",
+              "value": "519",
+              "uniqueID": "1372"
+            },
+            {
+              "identifier": "618",
+              "sequence": "1.0",
+              "value": "618",
+              "uniqueID": "1373"
+            },
+            {
+              "identifier": "644",
+              "sequence": "1.0",
+              "value": "644",
+              "uniqueID": "1374"
+            },
+            {
+              "identifier": "565",
+              "sequence": "1.0",
+              "value": "565",
+              "uniqueID": "1375"
+            },
+            {
+              "identifier": "617",
+              "sequence": "1.0",
+              "value": "617",
+              "uniqueID": "1376"
+            },
+            {
+              "identifier": "643",
+              "sequence": "1.0",
+              "value": "643",
+              "uniqueID": "1377"
+            },
+            {
+              "identifier": "645",
+              "sequence": "1.0",
+              "value": "645",
+              "uniqueID": "1378"
+            },
+            {
+              "identifier": "647",
+              "sequence": "1.0",
+              "value": "647",
+              "uniqueID": "1379"
+            },
+            {
+              "identifier": "678",
+              "sequence": "1.0",
+              "value": "678",
+              "uniqueID": "1381"
+            },
+            {
+              "identifier": "562",
+              "sequence": "1.0",
+              "value": "562",
+              "uniqueID": "1395"
+            },
+            {
+              "identifier": "457",
+              "sequence": "1.0",
+              "value": "457",
+              "uniqueID": "1396"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "sold in stores",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "1151",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "freeshippingeligible",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "freeshippingeligible-66473",
+              "sequence": "0.0",
+              "unitID": "yes",
+              "value": "yes",
+              "uniqueID": "354943"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "free-shipping-eligible",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1528",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "Promotion",
+          "attribute.natural": "[\"Free Shipping\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "Free Shipping",
+              "sequence": "1.0",
+              "unitID": "Shipping",
+              "value": "Free Shipping",
+              "uniqueID": "1174"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "true",
+          "searchable": "true",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "Promotion",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "1054",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "Rating",
+          "attribute.natural": "[\"5\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "5",
+              "sequence": "1.0",
+              "value": "5",
+              "uniqueID": "1171"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "Rating",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "1053",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "ShippingType",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "Free Standard Ground Shipping",
+              "sequence": "1.0",
+              "unitID": "Shipping",
+              "value": "Free Standard Ground Shipping",
+              "uniqueID": "1164"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "ShippingType",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1052",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-drivesize",
+          "attribute.natural": "[\"1 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-drivesize-66473",
+              "sequence": "0.0",
+              "unitID": "INH",
+              "value": "1 in",
+              "uniqueID": "6593849"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "Drive Size",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10764",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxrpm",
+          "attribute.natural": "[\"5,500\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxrpm-66473",
+              "sequence": "0.0",
+              "value": "5,500",
+              "uniqueID": "7243776"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "2.0",
+          "storeDisplay": "false",
+          "name": "Max. RPM",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10763",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-impactsperminute",
+          "attribute.natural": "[\"770\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-impactsperminute-66473",
+              "sequence": "0.0",
+              "value": "770",
+              "uniqueID": "1978288"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "3.0",
+          "storeDisplay": "false",
+          "name": "Impacts Per Minute",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11240",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxreversetorque",
+          "attribute.natural": "[\"2,100 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxreversetorque-66473",
+              "sequence": "0.0",
+              "value": "2,100 ft&#45;lbs.",
+              "uniqueID": "6593851"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "4.0",
+          "storeDisplay": "false",
+          "name": "Max. Reverse Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11238",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxforwardtorque",
+          "attribute.natural": "[\"2,000 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxforwardtorque-66473",
+              "sequence": "0.0",
+              "value": "2,000 ft&#45;lbs.",
+              "uniqueID": "6593850"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "5.0",
+          "storeDisplay": "false",
+          "name": "Max. Forward Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11239",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-minworkingtorque",
+          "attribute.natural": "[\"40 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-minworkingtorque-66473",
+              "sequence": "0.0",
+              "value": "40 ft&#45;lbs.",
+              "uniqueID": "7243779"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "6.0",
+          "storeDisplay": "false",
+          "name": "Min. Working Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11236",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxworkingtorque",
+          "attribute.natural": "[\"2,100 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxworkingtorque-66473",
+              "sequence": "0.0",
+              "value": "2,100 ft&#45;lbs.",
+              "uniqueID": "7243777"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "7.0",
+          "storeDisplay": "false",
+          "name": "Max. Working Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11237",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-airconsumption",
+          "attribute.natural": "[\"14 cfm\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-airconsumption-66473",
+              "sequence": "0.0",
+              "unitID": "cfm",
+              "value": "14 cfm",
+              "uniqueID": "7243772"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "8.0",
+          "storeDisplay": "false",
+          "name": "Air Consumption",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10767",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-cfmatload",
+          "attribute.natural": "[\"56\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-cfmatload-66473",
+              "sequence": "0.0",
+              "value": "56",
+              "uniqueID": "7243773"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "9.0",
+          "storeDisplay": "false",
+          "name": "CFM at Load",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11273",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-nutbustingtorque",
+          "attribute.natural": "[\"2,100 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-nutbustingtorque-66473",
+              "sequence": "0.0",
+              "value": "2,100 ft&#45;lbs.",
+              "uniqueID": "6593853"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "10.0",
+          "storeDisplay": "false",
+          "name": "Nut Busting Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "13268",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxpsi",
+          "attribute.natural": "[\"90\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxpsi-66473",
+              "sequence": "0.0",
+              "value": "90",
+              "uniqueID": "7243775"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "11.0",
+          "storeDisplay": "false",
+          "name": "Max. PSI",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10444",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-airinletsize",
+          "attribute.natural": "[\"1/2 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-airinletsize-66473",
+              "sequence": "0.0",
+              "unitID": "inch",
+              "value": "1/2 in",
+              "uniqueID": "6593847"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "12.0",
+          "storeDisplay": "false",
+          "name": "Air Inlet Size",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10766",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-hammermechanism",
+          "attribute.natural": "[\"Y\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-hammermechanism-66473",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "1978289"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "13.0",
+          "storeDisplay": "false",
+          "name": "Hammer Mechanism",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11241",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-minhosesize",
+          "attribute.natural": "[\"3/4 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-minhosesize-66473",
+              "sequence": "0.0",
+              "unitID": "inch",
+              "value": "3/4 in",
+              "uniqueID": "7243778"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "14.0",
+          "storeDisplay": "false",
+          "name": "Min. Hose Size",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10761",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-variablespeed",
+          "attribute.natural": "[\"Y\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-variablespeed-66473",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "1978279"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "15.0",
+          "storeDisplay": "false",
+          "name": "Variable Speed",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10759",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-reversible",
+          "attribute.natural": "[\"Y\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-reversible-66473",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "1978281"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "16.0",
+          "storeDisplay": "false",
+          "name": "Reversible",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10760",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-caseincluded",
+          "attribute.natural": "[\"N\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-caseincluded-66473",
+              "sequence": "0.0",
+              "unitID": "N",
+              "value": "N",
+              "uniqueID": "1978292"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "17.0",
+          "storeDisplay": "false",
+          "name": "Case Included",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10765",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-toollength",
+          "attribute.natural": "[\"19.125 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-toollength-66473",
+              "sequence": "0.0",
+              "unitID": "INH",
+              "value": "19.125 in",
+              "uniqueID": "6593855"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "20.0",
+          "storeDisplay": "false",
+          "name": "Tool Length",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11235",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-productweight",
+          "attribute.natural": "[\"21.5800 lb\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-productweight-66473",
+              "sequence": "0.0",
+              "unitID": "LBR",
+              "value": "21.5800 lb",
+              "uniqueID": "7243780"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "21.0",
+          "storeDisplay": "false",
+          "name": "Product Weight",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10443",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-dimensionslxwxhin",
+          "attribute.natural": "[\"19.1 x 9.5 x 6.5 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-dimensionslxwxhin-66473",
+              "sequence": "0.0",
+              "unitOfMeasure": " ",
+              "unitID": "inch",
+              "value": "19.1 x 9.5 x 6.5 in",
+              "uniqueID": "7243774"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "22.0",
+          "storeDisplay": "false",
+          "name": "Dimensions L x W x H (in.)",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10446",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "fsdeligible",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "fsdeligible-66473",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "6431179"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "1000.0",
+          "storeDisplay": "false",
+          "name": "fsdEligible",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "26251",
+          "swatchable": "false"
+        }
+      ]
+    },
+    {
+      "hasSingleSKU": false,
+      "buyable": "true",
+      "resourceId": "https://www.northerntool.com/search/resources/store/6970/productview/byId/113776",
+      "uniqueID": "113776",
+      "extendedBaseOffer": "false",
+      "name": "Klutch Heavy-Duty Air Impact Wrench with 8in. Anvil and D-Handle, 1in. Drive, 10 CFM, 2500 Ft./Lbs. Torque",
+      "shortDescription": "Klutch Heavy-Duty Air Impact Wrench with 8in. Anvil and D-Handle, 1in. Drive, 10 CFM, 2500 Ft./Lbs. Torque",
+      "manufacturer": "Klutch",
+      "startDate": "2014-12-23T16:51:10.000Z",
+      "catalogEntryTypeCode": "ItemBean",
+      "parentCatalogGroupID": [
+        "10101_3369",
+        "10101_2057",
+        "10101_6010",
+        "10001_1198"
+      ],
+      "extendedOffer": "true",
+      "inventories.715837934.quantity": "63.0",
+      "thumbnailRaw": "/products/478/images/47874.jpg",
+      "thumbnail": "/products/478/images/47874.jpg",
+      "seo": {
+        "href": "/klutch-heavy-duty-air-impact-wrench-with-8in-anvil-and-d-handle-1in-drive-10-cfm-2500-ft-lbs-torque-47874"
+      },
+      "partNumber": "47874",
+      "storeID": "6970",
+      "inventories.total.quantity": "63.0",
+      "price": [
+        {
+          "usage": "Display",
+          "description": "L",
+          "currency": "USD",
+          "value": "399.99"
+        },
+        {
+          "usage": "Offer",
+          "contractId": "606",
+          "description": "I",
+          "currency": "USD",
+          "value": "399.99"
+        }
+      ],
+      "attributes": [
+        {
+          "identifier": "Collections",
+          "attribute.natural": "[\"black-friday-starts-now\",\"new-low-prices\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "black-friday-starts-now",
+              "sequence": "0.0",
+              "value": "black-friday-starts-now",
+              "uniqueID": "7685463"
+            },
+            {
+              "identifier": "new-low-prices",
+              "sequence": "0.0",
+              "value": "new-low-prices",
+              "uniqueID": "7628351"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "true",
+          "searchable": "true",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "Collections",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "37051",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "stockstatus",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "stockstatus-47874",
+              "sequence": "0.0",
+              "unitID": "second",
+              "value": "S",
+              "uniqueID": "109235"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "stock-status",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1536",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "stocksource",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "stocksource-47874",
+              "sequence": "0.0",
+              "unitID": "warehouse",
+              "value": "warehouse",
+              "uniqueID": "109232"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "stock-source",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1535",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "shipmethod",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "shipmethod-47874",
+              "sequence": "0.0",
+              "unitID": "NA",
+              "value": "NA",
+              "uniqueID": "109238"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "ship-method",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1534",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "linetype",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "linetype-47874",
+              "sequence": "0.0",
+              "unitID": "SEC",
+              "value": "S2",
+              "uniqueID": "109240"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "line-type",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1530",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "Deal of the Day",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "7682372",
+              "sequence": "0.0",
+              "value": "10/20/2024",
+              "uniqueID": "7682372"
+            },
+            {
+              "identifier": "7906663",
+              "sequence": "0.0",
+              "value": "11/20/2024",
+              "uniqueID": "7906663"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "Deal of the Day",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1056",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "upc",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "109236",
+              "sequence": "0.0",
+              "value": "47874",
+              "uniqueID": "109236"
+            },
+            {
+              "identifier": "5020503",
+              "sequence": "0.0",
+              "value": "840321742681",
+              "uniqueID": "5020503"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "UPC",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1539",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "storestocked",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "storestocked-47874",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "109237"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "store-stocked",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1538",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "buyable",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "buyable-47874",
+              "sequence": "0.0",
+              "unitID": "yes",
+              "value": "yes",
+              "uniqueID": "109234"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "buyable",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1252",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "advantageeligible",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "advantageeligible-47874",
+              "sequence": "0.0",
+              "unitID": "yes",
+              "value": "yes",
+              "uniqueID": "9975161"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "advantage-eligible",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1251",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "sold-at-store",
+          "attribute.natural": "[\"443\",\"7\",\"75\",\"84\",\"79\",\"10\",\"78\",\"3\",\"16\",\"19\",\"72\",\"36\",\"80\",\"52\",\"53\",\"546\",\"550\",\"608\",\"54\",\"65\",\"56\",\"536\",\"524\",\"609\",\"55\",\"513\",\"660\",\"505\",\"661\",\"655\",\"656\",\"662\",\"515\",\"663\",\"549\",\"620\",\"548\",\"543\",\"460\",\"526\",\"659\",\"416\",\"658\",\"554\",\"615\",\"555\",\"404\",\"525\",\"610\",\"556\",\"537\",\"514\",\"619\",\"611\",\"630\",\"518\",\"406\",\"650\",\"653\",\"470\",\"664\",\"681\",\"538\",\"680\",\"444\",\"540\",\"665\",\"465\",\"667\",\"640\",\"480\",\"481\",\"616\",\"668\",\"539\",\"631\",\"506\",\"669\",\"670\",\"433\",\"690\",\"672\",\"675\",\"691\",\"674\",\"693\",\"560\",\"673\",\"677\",\"676\",\"632\",\"685\",\"531\",\"679\",\"614\",\"635\",\"621\",\"649\",\"648\",\"646\",\"492\",\"695\",\"482\",\"335\",\"567\",\"569\",\"568\",\"519\",\"618\",\"644\",\"565\",\"617\",\"643\",\"645\",\"647\",\"678\",\"562\",\"457\",\"570\",\"495\",\"581\",\"590\",\"682\",\"564\",\"692\",\"563\",\"580\",\"642\",\"694\",\"622\",\"583\",\"585\",\"623\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "570",
+              "sequence": "0.0",
+              "value": "570",
+              "uniqueID": "6548351"
+            },
+            {
+              "identifier": "495",
+              "sequence": "0.0",
+              "value": "495",
+              "uniqueID": "4048651"
+            },
+            {
+              "identifier": "581",
+              "sequence": "0.0",
+              "value": "581",
+              "uniqueID": "3899951"
+            },
+            {
+              "identifier": "590",
+              "sequence": "0.0",
+              "value": "590",
+              "uniqueID": "4981852"
+            },
+            {
+              "identifier": "682",
+              "sequence": "0.0",
+              "value": "682",
+              "uniqueID": "4981851"
+            },
+            {
+              "identifier": "564",
+              "sequence": "0.0",
+              "value": "564",
+              "uniqueID": "3005151"
+            },
+            {
+              "identifier": "692",
+              "sequence": "0.0",
+              "value": "692",
+              "uniqueID": "3005152"
+            },
+            {
+              "identifier": "563",
+              "sequence": "0.0",
+              "value": "563",
+              "uniqueID": "3005153"
+            },
+            {
+              "identifier": "580",
+              "sequence": "0.0",
+              "value": "580",
+              "uniqueID": "3005155"
+            },
+            {
+              "identifier": "642",
+              "sequence": "0.0",
+              "value": "642",
+              "uniqueID": "3005156"
+            },
+            {
+              "identifier": "694",
+              "sequence": "0.0",
+              "value": "694",
+              "uniqueID": "6316651"
+            },
+            {
+              "identifier": "622",
+              "sequence": "0.0",
+              "value": "622",
+              "uniqueID": "6490751"
+            },
+            {
+              "identifier": "583",
+              "sequence": "0.0",
+              "value": "583",
+              "uniqueID": "6499051"
+            },
+            {
+              "identifier": "585",
+              "sequence": "0.0",
+              "value": "585",
+              "uniqueID": "7351351"
+            },
+            {
+              "identifier": "623",
+              "sequence": "0.0",
+              "value": "623",
+              "uniqueID": "7628251"
+            },
+            {
+              "identifier": "443",
+              "sequence": "1.0",
+              "value": "443",
+              "uniqueID": "1251"
+            },
+            {
+              "identifier": "7",
+              "sequence": "1.0",
+              "value": "7",
+              "uniqueID": "1252"
+            },
+            {
+              "identifier": "75",
+              "sequence": "1.0",
+              "value": "75",
+              "uniqueID": "1253"
+            },
+            {
+              "identifier": "84",
+              "sequence": "1.0",
+              "value": "84",
+              "uniqueID": "1254"
+            },
+            {
+              "identifier": "79",
+              "sequence": "1.0",
+              "value": "79",
+              "uniqueID": "1255"
+            },
+            {
+              "identifier": "10",
+              "sequence": "1.0",
+              "value": "10",
+              "uniqueID": "1256"
+            },
+            {
+              "identifier": "78",
+              "sequence": "1.0",
+              "value": "78",
+              "uniqueID": "1257"
+            },
+            {
+              "identifier": "3",
+              "sequence": "1.0",
+              "value": "3",
+              "uniqueID": "1258"
+            },
+            {
+              "identifier": "16",
+              "sequence": "1.0",
+              "value": "16",
+              "uniqueID": "1259"
+            },
+            {
+              "identifier": "19",
+              "sequence": "1.0",
+              "value": "19",
+              "uniqueID": "1260"
+            },
+            {
+              "identifier": "72",
+              "sequence": "1.0",
+              "value": "72",
+              "uniqueID": "1261"
+            },
+            {
+              "identifier": "36",
+              "sequence": "1.0",
+              "value": "36",
+              "uniqueID": "1262"
+            },
+            {
+              "identifier": "80",
+              "sequence": "1.0",
+              "value": "80",
+              "uniqueID": "1263"
+            },
+            {
+              "identifier": "52",
+              "sequence": "1.0",
+              "value": "52",
+              "uniqueID": "1264"
+            },
+            {
+              "identifier": "53",
+              "sequence": "1.0",
+              "value": "53",
+              "uniqueID": "1265"
+            },
+            {
+              "identifier": "546",
+              "sequence": "1.0",
+              "value": "546",
+              "uniqueID": "1266"
+            },
+            {
+              "identifier": "550",
+              "sequence": "1.0",
+              "value": "550",
+              "uniqueID": "1267"
+            },
+            {
+              "identifier": "608",
+              "sequence": "1.0",
+              "value": "608",
+              "uniqueID": "1268"
+            },
+            {
+              "identifier": "54",
+              "sequence": "1.0",
+              "value": "54",
+              "uniqueID": "1269"
+            },
+            {
+              "identifier": "65",
+              "sequence": "1.0",
+              "value": "65",
+              "uniqueID": "1270"
+            },
+            {
+              "identifier": "56",
+              "sequence": "1.0",
+              "value": "56",
+              "uniqueID": "1271"
+            },
+            {
+              "identifier": "536",
+              "sequence": "1.0",
+              "value": "536",
+              "uniqueID": "1272"
+            },
+            {
+              "identifier": "524",
+              "sequence": "1.0",
+              "value": "524",
+              "uniqueID": "1273"
+            },
+            {
+              "identifier": "609",
+              "sequence": "1.0",
+              "value": "609",
+              "uniqueID": "1274"
+            },
+            {
+              "identifier": "55",
+              "sequence": "1.0",
+              "value": "55",
+              "uniqueID": "1275"
+            },
+            {
+              "identifier": "513",
+              "sequence": "1.0",
+              "value": "513",
+              "uniqueID": "1278"
+            },
+            {
+              "identifier": "660",
+              "sequence": "1.0",
+              "value": "660",
+              "uniqueID": "1279"
+            },
+            {
+              "identifier": "505",
+              "sequence": "1.0",
+              "value": "505",
+              "uniqueID": "1280"
+            },
+            {
+              "identifier": "661",
+              "sequence": "1.0",
+              "value": "661",
+              "uniqueID": "1281"
+            },
+            {
+              "identifier": "655",
+              "sequence": "1.0",
+              "value": "655",
+              "uniqueID": "1282"
+            },
+            {
+              "identifier": "656",
+              "sequence": "1.0",
+              "value": "656",
+              "uniqueID": "1283"
+            },
+            {
+              "identifier": "662",
+              "sequence": "1.0",
+              "value": "662",
+              "uniqueID": "1284"
+            },
+            {
+              "identifier": "515",
+              "sequence": "1.0",
+              "value": "515",
+              "uniqueID": "1285"
+            },
+            {
+              "identifier": "663",
+              "sequence": "1.0",
+              "value": "663",
+              "uniqueID": "1287"
+            },
+            {
+              "identifier": "549",
+              "sequence": "1.0",
+              "value": "549",
+              "uniqueID": "1289"
+            },
+            {
+              "identifier": "620",
+              "sequence": "1.0",
+              "value": "620",
+              "uniqueID": "1290"
+            },
+            {
+              "identifier": "548",
+              "sequence": "1.0",
+              "value": "548",
+              "uniqueID": "1291"
+            },
+            {
+              "identifier": "543",
+              "sequence": "1.0",
+              "value": "543",
+              "uniqueID": "1292"
+            },
+            {
+              "identifier": "460",
+              "sequence": "1.0",
+              "value": "460",
+              "uniqueID": "1293"
+            },
+            {
+              "identifier": "526",
+              "sequence": "1.0",
+              "value": "526",
+              "uniqueID": "1294"
+            },
+            {
+              "identifier": "659",
+              "sequence": "1.0",
+              "value": "659",
+              "uniqueID": "1295"
+            },
+            {
+              "identifier": "416",
+              "sequence": "1.0",
+              "value": "416",
+              "uniqueID": "1296"
+            },
+            {
+              "identifier": "658",
+              "sequence": "1.0",
+              "value": "658",
+              "uniqueID": "1297"
+            },
+            {
+              "identifier": "554",
+              "sequence": "1.0",
+              "value": "554",
+              "uniqueID": "1298"
+            },
+            {
+              "identifier": "615",
+              "sequence": "1.0",
+              "value": "615",
+              "uniqueID": "1299"
+            },
+            {
+              "identifier": "555",
+              "sequence": "1.0",
+              "value": "555",
+              "uniqueID": "1300"
+            },
+            {
+              "identifier": "404",
+              "sequence": "1.0",
+              "value": "404",
+              "uniqueID": "1301"
+            },
+            {
+              "identifier": "525",
+              "sequence": "1.0",
+              "value": "525",
+              "uniqueID": "1302"
+            },
+            {
+              "identifier": "610",
+              "sequence": "1.0",
+              "value": "610",
+              "uniqueID": "1303"
+            },
+            {
+              "identifier": "556",
+              "sequence": "1.0",
+              "value": "556",
+              "uniqueID": "1304"
+            },
+            {
+              "identifier": "537",
+              "sequence": "1.0",
+              "value": "537",
+              "uniqueID": "1305"
+            },
+            {
+              "identifier": "514",
+              "sequence": "1.0",
+              "value": "514",
+              "uniqueID": "1306"
+            },
+            {
+              "identifier": "619",
+              "sequence": "1.0",
+              "value": "619",
+              "uniqueID": "1308"
+            },
+            {
+              "identifier": "611",
+              "sequence": "1.0",
+              "value": "611",
+              "uniqueID": "1309"
+            },
+            {
+              "identifier": "630",
+              "sequence": "1.0",
+              "value": "630",
+              "uniqueID": "1310"
+            },
+            {
+              "identifier": "518",
+              "sequence": "1.0",
+              "value": "518",
+              "uniqueID": "1311"
+            },
+            {
+              "identifier": "406",
+              "sequence": "1.0",
+              "value": "406",
+              "uniqueID": "1312"
+            },
+            {
+              "identifier": "650",
+              "sequence": "1.0",
+              "value": "650",
+              "uniqueID": "1313"
+            },
+            {
+              "identifier": "653",
+              "sequence": "1.0",
+              "value": "653",
+              "uniqueID": "1314"
+            },
+            {
+              "identifier": "470",
+              "sequence": "1.0",
+              "value": "470",
+              "uniqueID": "1315"
+            },
+            {
+              "identifier": "664",
+              "sequence": "1.0",
+              "value": "664",
+              "uniqueID": "1316"
+            },
+            {
+              "identifier": "681",
+              "sequence": "1.0",
+              "value": "681",
+              "uniqueID": "1317"
+            },
+            {
+              "identifier": "538",
+              "sequence": "1.0",
+              "value": "538",
+              "uniqueID": "1319"
+            },
+            {
+              "identifier": "680",
+              "sequence": "1.0",
+              "value": "680",
+              "uniqueID": "1321"
+            },
+            {
+              "identifier": "444",
+              "sequence": "1.0",
+              "value": "444",
+              "uniqueID": "1322"
+            },
+            {
+              "identifier": "540",
+              "sequence": "1.0",
+              "value": "540",
+              "uniqueID": "1324"
+            },
+            {
+              "identifier": "665",
+              "sequence": "1.0",
+              "value": "665",
+              "uniqueID": "1325"
+            },
+            {
+              "identifier": "465",
+              "sequence": "1.0",
+              "value": "465",
+              "uniqueID": "1326"
+            },
+            {
+              "identifier": "667",
+              "sequence": "1.0",
+              "value": "667",
+              "uniqueID": "1327"
+            },
+            {
+              "identifier": "640",
+              "sequence": "1.0",
+              "value": "640",
+              "uniqueID": "1328"
+            },
+            {
+              "identifier": "480",
+              "sequence": "1.0",
+              "value": "480",
+              "uniqueID": "1331"
+            },
+            {
+              "identifier": "481",
+              "sequence": "1.0",
+              "value": "481",
+              "uniqueID": "1332"
+            },
+            {
+              "identifier": "616",
+              "sequence": "1.0",
+              "value": "616",
+              "uniqueID": "1333"
+            },
+            {
+              "identifier": "668",
+              "sequence": "1.0",
+              "value": "668",
+              "uniqueID": "1335"
+            },
+            {
+              "identifier": "539",
+              "sequence": "1.0",
+              "value": "539",
+              "uniqueID": "1336"
+            },
+            {
+              "identifier": "631",
+              "sequence": "1.0",
+              "value": "631",
+              "uniqueID": "1337"
+            },
+            {
+              "identifier": "506",
+              "sequence": "1.0",
+              "value": "506",
+              "uniqueID": "1338"
+            },
+            {
+              "identifier": "669",
+              "sequence": "1.0",
+              "value": "669",
+              "uniqueID": "1339"
+            },
+            {
+              "identifier": "670",
+              "sequence": "1.0",
+              "value": "670",
+              "uniqueID": "1340"
+            },
+            {
+              "identifier": "433",
+              "sequence": "1.0",
+              "value": "433",
+              "uniqueID": "1341"
+            },
+            {
+              "identifier": "690",
+              "sequence": "1.0",
+              "value": "690",
+              "uniqueID": "1342"
+            },
+            {
+              "identifier": "672",
+              "sequence": "1.0",
+              "value": "672",
+              "uniqueID": "1343"
+            },
+            {
+              "identifier": "675",
+              "sequence": "1.0",
+              "value": "675",
+              "uniqueID": "1344"
+            },
+            {
+              "identifier": "691",
+              "sequence": "1.0",
+              "value": "691",
+              "uniqueID": "1346"
+            },
+            {
+              "identifier": "674",
+              "sequence": "1.0",
+              "value": "674",
+              "uniqueID": "1347"
+            },
+            {
+              "identifier": "693",
+              "sequence": "1.0",
+              "value": "693",
+              "uniqueID": "1348"
+            },
+            {
+              "identifier": "560",
+              "sequence": "1.0",
+              "value": "560",
+              "uniqueID": "1349"
+            },
+            {
+              "identifier": "673",
+              "sequence": "1.0",
+              "value": "673",
+              "uniqueID": "1350"
+            },
+            {
+              "identifier": "677",
+              "sequence": "1.0",
+              "value": "677",
+              "uniqueID": "1351"
+            },
+            {
+              "identifier": "676",
+              "sequence": "1.0",
+              "value": "676",
+              "uniqueID": "1352"
+            },
+            {
+              "identifier": "632",
+              "sequence": "1.0",
+              "value": "632",
+              "uniqueID": "1353"
+            },
+            {
+              "identifier": "685",
+              "sequence": "1.0",
+              "value": "685",
+              "uniqueID": "1354"
+            },
+            {
+              "identifier": "531",
+              "sequence": "1.0",
+              "value": "531",
+              "uniqueID": "1355"
+            },
+            {
+              "identifier": "679",
+              "sequence": "1.0",
+              "value": "679",
+              "uniqueID": "1356"
+            },
+            {
+              "identifier": "614",
+              "sequence": "1.0",
+              "value": "614",
+              "uniqueID": "1357"
+            },
+            {
+              "identifier": "635",
+              "sequence": "1.0",
+              "value": "635",
+              "uniqueID": "1358"
+            },
+            {
+              "identifier": "621",
+              "sequence": "1.0",
+              "value": "621",
+              "uniqueID": "1360"
+            },
+            {
+              "identifier": "649",
+              "sequence": "1.0",
+              "value": "649",
+              "uniqueID": "1361"
+            },
+            {
+              "identifier": "648",
+              "sequence": "1.0",
+              "value": "648",
+              "uniqueID": "1362"
+            },
+            {
+              "identifier": "646",
+              "sequence": "1.0",
+              "value": "646",
+              "uniqueID": "1363"
+            },
+            {
+              "identifier": "492",
+              "sequence": "1.0",
+              "value": "492",
+              "uniqueID": "1364"
+            },
+            {
+              "identifier": "695",
+              "sequence": "1.0",
+              "value": "695",
+              "uniqueID": "1365"
+            },
+            {
+              "identifier": "482",
+              "sequence": "1.0",
+              "value": "482",
+              "uniqueID": "1366"
+            },
+            {
+              "identifier": "335",
+              "sequence": "1.0",
+              "value": "335",
+              "uniqueID": "1368"
+            },
+            {
+              "identifier": "567",
+              "sequence": "1.0",
+              "value": "567",
+              "uniqueID": "1369"
+            },
+            {
+              "identifier": "569",
+              "sequence": "1.0",
+              "value": "569",
+              "uniqueID": "1370"
+            },
+            {
+              "identifier": "568",
+              "sequence": "1.0",
+              "value": "568",
+              "uniqueID": "1371"
+            },
+            {
+              "identifier": "519",
+              "sequence": "1.0",
+              "value": "519",
+              "uniqueID": "1372"
+            },
+            {
+              "identifier": "618",
+              "sequence": "1.0",
+              "value": "618",
+              "uniqueID": "1373"
+            },
+            {
+              "identifier": "644",
+              "sequence": "1.0",
+              "value": "644",
+              "uniqueID": "1374"
+            },
+            {
+              "identifier": "565",
+              "sequence": "1.0",
+              "value": "565",
+              "uniqueID": "1375"
+            },
+            {
+              "identifier": "617",
+              "sequence": "1.0",
+              "value": "617",
+              "uniqueID": "1376"
+            },
+            {
+              "identifier": "643",
+              "sequence": "1.0",
+              "value": "643",
+              "uniqueID": "1377"
+            },
+            {
+              "identifier": "645",
+              "sequence": "1.0",
+              "value": "645",
+              "uniqueID": "1378"
+            },
+            {
+              "identifier": "647",
+              "sequence": "1.0",
+              "value": "647",
+              "uniqueID": "1379"
+            },
+            {
+              "identifier": "678",
+              "sequence": "1.0",
+              "value": "678",
+              "uniqueID": "1381"
+            },
+            {
+              "identifier": "562",
+              "sequence": "1.0",
+              "value": "562",
+              "uniqueID": "1395"
+            },
+            {
+              "identifier": "457",
+              "sequence": "1.0",
+              "value": "457",
+              "uniqueID": "1396"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "sold in stores",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "1151",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "freeshippingeligible",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "freeshippingeligible-47874",
+              "sequence": "0.0",
+              "unitID": "yes",
+              "value": "yes",
+              "uniqueID": "109233"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "free-shipping-eligible",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1528",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "Promotion",
+          "attribute.natural": "[\"Free Shipping\",\"Advantage Exclusives\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "Free Shipping",
+              "sequence": "1.0",
+              "unitID": "Shipping",
+              "value": "Free Shipping",
+              "uniqueID": "1174"
+            },
+            {
+              "identifier": "Advantage Exclusives",
+              "sequence": "1.0",
+              "unitID": "Exclusives",
+              "value": "Advantage Exclusives",
+              "uniqueID": "1172"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "true",
+          "searchable": "true",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "Promotion",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "1054",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "Rating",
+          "attribute.natural": "[\"4\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "4",
+              "sequence": "1.0",
+              "value": "4",
+              "uniqueID": "1170"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "Rating",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "1053",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "ShippingType",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "Free Standard Ground Shipping",
+              "sequence": "1.0",
+              "unitID": "Shipping",
+              "value": "Free Standard Ground Shipping",
+              "uniqueID": "1164"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "ShippingType",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1052",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-drivesize",
+          "attribute.natural": "[\"1 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-drivesize-47874",
+              "sequence": "0.0",
+              "unitID": "INH",
+              "value": "1 in",
+              "uniqueID": "6594512"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "Drive Size",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10764",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxrpm",
+          "attribute.natural": "[\"5,000\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxrpm-47874",
+              "sequence": "0.0",
+              "value": "5,000",
+              "uniqueID": "6270698"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "2.0",
+          "storeDisplay": "false",
+          "name": "Max. RPM",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10763",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-impactsperminute",
+          "attribute.natural": "[\"700\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-impactsperminute-47874",
+              "sequence": "0.0",
+              "value": "700",
+              "uniqueID": "1929501"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "3.0",
+          "storeDisplay": "false",
+          "name": "Impacts Per Minute",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11240",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxreversetorque",
+          "attribute.natural": "[\"2,500 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxreversetorque-47874",
+              "sequence": "0.0",
+              "value": "2,500 ft&#45;lbs.",
+              "uniqueID": "6594514"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "4.0",
+          "storeDisplay": "false",
+          "name": "Max. Reverse Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11238",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxforwardtorque",
+          "attribute.natural": "[\"1,800 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxforwardtorque-47874",
+              "sequence": "0.0",
+              "value": "1,800 ft&#45;lbs.",
+              "uniqueID": "6594513"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "5.0",
+          "storeDisplay": "false",
+          "name": "Max. Forward Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11239",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-minworkingtorque",
+          "attribute.natural": "[\"400 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-minworkingtorque-47874",
+              "sequence": "0.0",
+              "value": "400 ft&#45;lbs.",
+              "uniqueID": "6594517"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "6.0",
+          "storeDisplay": "false",
+          "name": "Min. Working Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11236",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxworkingtorque",
+          "attribute.natural": "[\"1,800 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxworkingtorque-47874",
+              "sequence": "0.0",
+              "value": "1,800 ft&#45;lbs.",
+              "uniqueID": "6594515"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "7.0",
+          "storeDisplay": "false",
+          "name": "Max. Working Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11237",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-airconsumption",
+          "attribute.natural": "[\"10 cfm\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-airconsumption-47874",
+              "sequence": "0.0",
+              "unitID": "cfm",
+              "value": "10 cfm",
+              "uniqueID": "6270692"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "8.0",
+          "storeDisplay": "false",
+          "name": "Air Consumption",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10767",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxpsi",
+          "attribute.natural": "[\"90\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxpsi-47874",
+              "sequence": "0.0",
+              "value": "90",
+              "uniqueID": "1929499"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "11.0",
+          "storeDisplay": "false",
+          "name": "Max. PSI",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10444",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-airinletsize",
+          "attribute.natural": "[\"1/2 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-airinletsize-47874",
+              "sequence": "0.0",
+              "unitID": "inch",
+              "value": "1/2 in",
+              "uniqueID": "6594510"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "12.0",
+          "storeDisplay": "false",
+          "name": "Air Inlet Size",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10766",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-hammermechanism",
+          "attribute.natural": "[\"Y\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-hammermechanism-47874",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "1929502"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "13.0",
+          "storeDisplay": "false",
+          "name": "Hammer Mechanism",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11241",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-minhosesize",
+          "attribute.natural": "[\"1/2 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-minhosesize-47874",
+              "sequence": "0.0",
+              "unitID": "inch",
+              "value": "1/2 in",
+              "uniqueID": "6594516"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "14.0",
+          "storeDisplay": "false",
+          "name": "Min. Hose Size",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10761",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-variablespeed",
+          "attribute.natural": "[\"Y\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-variablespeed-47874",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "1929490"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "15.0",
+          "storeDisplay": "false",
+          "name": "Variable Speed",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10759",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-reversible",
+          "attribute.natural": "[\"Y\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-reversible-47874",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "1929492"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "16.0",
+          "storeDisplay": "false",
+          "name": "Reversible",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10760",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-caseincluded",
+          "attribute.natural": "[\"N\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-caseincluded-47874",
+              "sequence": "0.0",
+              "unitID": "N",
+              "value": "N",
+              "uniqueID": "1929504"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "17.0",
+          "storeDisplay": "false",
+          "name": "Case Included",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10765",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-boltcapacity",
+          "attribute.natural": "[\"1.25 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-boltcapacity-47874",
+              "sequence": "0.0",
+              "unitID": "INH",
+              "value": "1.25 in",
+              "uniqueID": "6594511"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "18.0",
+          "storeDisplay": "false",
+          "name": "Bolt Capacity",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11242",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-noiselevel",
+          "attribute.natural": "[\"97 dB\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-noiselevel-47874",
+              "sequence": "0.0",
+              "unitID": "dB",
+              "value": "97 dB",
+              "uniqueID": "6594518"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "19.0",
+          "storeDisplay": "false",
+          "name": "Noise Level",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10648",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-toollength",
+          "attribute.natural": "[\"20.75 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-toollength-47874",
+              "sequence": "0.0",
+              "unitID": "INH",
+              "value": "20.75 in",
+              "uniqueID": "6594519"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "20.0",
+          "storeDisplay": "false",
+          "name": "Tool Length",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11235",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "fsdeligible",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "fsdeligible-47874",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "6420304"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "1000.0",
+          "storeDisplay": "false",
+          "name": "fsdEligible",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "26251",
+          "swatchable": "false"
+        }
+      ]
+    },
+    {
+      "hasSingleSKU": false,
+      "buyable": "true",
+      "resourceId": "https://www.northerntool.com/search/resources/store/6970/productview/byId/142378",
+      "uniqueID": "142378",
+      "extendedBaseOffer": "false",
+      "name": "Ingersoll Rand Air Impact Wrench, 1in. Drive, 10 CFM, 1475 Ft./Lbs. Torque, Model# 285B-6",
+      "shortDescription": "Ingersoll Rand Air Impact Wrench, 1in. Drive, 10 CFM, 1475 Ft./Lbs. Torque, Model# 285B-6",
+      "manufacturer": "Ingersoll Rand",
+      "startDate": "2005-01-01T06:00:00.000Z",
+      "catalogEntryTypeCode": "ItemBean",
+      "parentCatalogGroupID": [
+        "10101_3360",
+        "10101_2057",
+        "10101_3359",
+        "10101_3372",
+        "10101_6010",
+        "10001_1166"
+      ],
+      "extendedOffer": "true",
+      "inventories.715837934.quantity": "51.0",
+      "thumbnailRaw": "/products/154/images/15414.jpg",
+      "thumbnail": "/products/154/images/15414.jpg",
+      "seo": {
+        "href": "/ingersoll-rand-air-impact-wrench-1in-drive-10-cfm-1475-ft-lbs-torque-model-285b-6-15414"
+      },
+      "partNumber": "15414",
+      "storeID": "6970",
+      "inventories.total.quantity": "51.0",
+      "price": [
+        {
+          "usage": "Display",
+          "description": "L",
+          "currency": "USD",
+          "value": "649.99"
+        },
+        {
+          "usage": "Offer",
+          "contractId": "606",
+          "description": "I",
+          "currency": "USD",
+          "value": "552.49"
+        }
+      ],
+      "attributes": [
+        {
+          "identifier": "Collections",
+          "attribute.natural": "[\"fathers-day-sale\",\"great-gifts\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "fathers-day-sale",
+              "sequence": "0.0",
+              "value": "fathers-day-sale",
+              "uniqueID": "7324451"
+            },
+            {
+              "identifier": "great-gifts",
+              "sequence": "0.0",
+              "value": "great-gifts",
+              "uniqueID": "9250151"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "true",
+          "searchable": "true",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "Collections",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "37051",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "stockstatus",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "stockstatus-15414",
+              "sequence": "0.0",
+              "unitID": "second",
+              "value": "S",
+              "uniqueID": "313510"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "stock-status",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1536",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "stocksource",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "stocksource-15414",
+              "sequence": "0.0",
+              "unitID": "warehouse",
+              "value": "warehouse",
+              "uniqueID": "313507"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "stock-source",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1535",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "shipmethod",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "shipmethod-15414",
+              "sequence": "0.0",
+              "unitID": "NA",
+              "value": "NA",
+              "uniqueID": "313515"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "ship-method",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1534",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "linetype",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "linetype-15414",
+              "sequence": "0.0",
+              "unitID": "SEC",
+              "value": "S2",
+              "uniqueID": "313517"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "line-type",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1530",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "upc",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "313511",
+              "sequence": "0.0",
+              "value": "663023047362",
+              "uniqueID": "313511"
+            },
+            {
+              "identifier": "313512",
+              "sequence": "0.0",
+              "value": "663023020037",
+              "uniqueID": "313512"
+            },
+            {
+              "identifier": "313513",
+              "sequence": "0.0",
+              "value": "663023010496",
+              "uniqueID": "313513"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "UPC",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1539",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "storestocked",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "storestocked-15414",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "313514"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "store-stocked",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1538",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "buyable",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "buyable-15414",
+              "sequence": "0.0",
+              "unitID": "yes",
+              "value": "yes",
+              "uniqueID": "313509"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "buyable",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1252",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "advantageeligible",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "advantageeligible-15414",
+              "sequence": "0.0",
+              "unitID": "yes",
+              "value": "yes",
+              "uniqueID": "10003293"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "advantage-eligible",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1251",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "sold-at-store",
+          "attribute.natural": "[\"443\",\"7\",\"75\",\"84\",\"79\",\"10\",\"78\",\"3\",\"16\",\"19\",\"72\",\"36\",\"80\",\"52\",\"53\",\"546\",\"550\",\"608\",\"54\",\"65\",\"56\",\"536\",\"524\",\"609\",\"55\",\"513\",\"660\",\"505\",\"661\",\"655\",\"656\",\"662\",\"515\",\"663\",\"549\",\"620\",\"548\",\"543\",\"460\",\"526\",\"659\",\"416\",\"658\",\"554\",\"615\",\"555\",\"404\",\"525\",\"610\",\"556\",\"537\",\"514\",\"619\",\"611\",\"630\",\"518\",\"406\",\"650\",\"653\",\"470\",\"664\",\"681\",\"538\",\"680\",\"444\",\"540\",\"665\",\"465\",\"667\",\"640\",\"480\",\"481\",\"616\",\"668\",\"539\",\"631\",\"506\",\"669\",\"670\",\"433\",\"690\",\"672\",\"675\",\"691\",\"674\",\"693\",\"560\",\"673\",\"677\",\"676\",\"632\",\"685\",\"531\",\"679\",\"614\",\"635\",\"621\",\"649\",\"648\",\"646\",\"492\",\"695\",\"482\",\"335\",\"567\",\"569\",\"568\",\"519\",\"618\",\"644\",\"565\",\"617\",\"643\",\"645\",\"647\",\"678\",\"562\",\"457\",\"570\",\"495\",\"581\",\"590\",\"682\",\"564\",\"692\",\"563\",\"580\",\"642\",\"694\",\"622\",\"585\",\"623\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "570",
+              "sequence": "0.0",
+              "value": "570",
+              "uniqueID": "6548351"
+            },
+            {
+              "identifier": "495",
+              "sequence": "0.0",
+              "value": "495",
+              "uniqueID": "4048651"
+            },
+            {
+              "identifier": "581",
+              "sequence": "0.0",
+              "value": "581",
+              "uniqueID": "3899951"
+            },
+            {
+              "identifier": "590",
+              "sequence": "0.0",
+              "value": "590",
+              "uniqueID": "4981852"
+            },
+            {
+              "identifier": "682",
+              "sequence": "0.0",
+              "value": "682",
+              "uniqueID": "4981851"
+            },
+            {
+              "identifier": "564",
+              "sequence": "0.0",
+              "value": "564",
+              "uniqueID": "3005151"
+            },
+            {
+              "identifier": "692",
+              "sequence": "0.0",
+              "value": "692",
+              "uniqueID": "3005152"
+            },
+            {
+              "identifier": "563",
+              "sequence": "0.0",
+              "value": "563",
+              "uniqueID": "3005153"
+            },
+            {
+              "identifier": "580",
+              "sequence": "0.0",
+              "value": "580",
+              "uniqueID": "3005155"
+            },
+            {
+              "identifier": "642",
+              "sequence": "0.0",
+              "value": "642",
+              "uniqueID": "3005156"
+            },
+            {
+              "identifier": "694",
+              "sequence": "0.0",
+              "value": "694",
+              "uniqueID": "6316651"
+            },
+            {
+              "identifier": "622",
+              "sequence": "0.0",
+              "value": "622",
+              "uniqueID": "6490751"
+            },
+            {
+              "identifier": "585",
+              "sequence": "0.0",
+              "value": "585",
+              "uniqueID": "7351351"
+            },
+            {
+              "identifier": "623",
+              "sequence": "0.0",
+              "value": "623",
+              "uniqueID": "7628251"
+            },
+            {
+              "identifier": "443",
+              "sequence": "1.0",
+              "value": "443",
+              "uniqueID": "1251"
+            },
+            {
+              "identifier": "7",
+              "sequence": "1.0",
+              "value": "7",
+              "uniqueID": "1252"
+            },
+            {
+              "identifier": "75",
+              "sequence": "1.0",
+              "value": "75",
+              "uniqueID": "1253"
+            },
+            {
+              "identifier": "84",
+              "sequence": "1.0",
+              "value": "84",
+              "uniqueID": "1254"
+            },
+            {
+              "identifier": "79",
+              "sequence": "1.0",
+              "value": "79",
+              "uniqueID": "1255"
+            },
+            {
+              "identifier": "10",
+              "sequence": "1.0",
+              "value": "10",
+              "uniqueID": "1256"
+            },
+            {
+              "identifier": "78",
+              "sequence": "1.0",
+              "value": "78",
+              "uniqueID": "1257"
+            },
+            {
+              "identifier": "3",
+              "sequence": "1.0",
+              "value": "3",
+              "uniqueID": "1258"
+            },
+            {
+              "identifier": "16",
+              "sequence": "1.0",
+              "value": "16",
+              "uniqueID": "1259"
+            },
+            {
+              "identifier": "19",
+              "sequence": "1.0",
+              "value": "19",
+              "uniqueID": "1260"
+            },
+            {
+              "identifier": "72",
+              "sequence": "1.0",
+              "value": "72",
+              "uniqueID": "1261"
+            },
+            {
+              "identifier": "36",
+              "sequence": "1.0",
+              "value": "36",
+              "uniqueID": "1262"
+            },
+            {
+              "identifier": "80",
+              "sequence": "1.0",
+              "value": "80",
+              "uniqueID": "1263"
+            },
+            {
+              "identifier": "52",
+              "sequence": "1.0",
+              "value": "52",
+              "uniqueID": "1264"
+            },
+            {
+              "identifier": "53",
+              "sequence": "1.0",
+              "value": "53",
+              "uniqueID": "1265"
+            },
+            {
+              "identifier": "546",
+              "sequence": "1.0",
+              "value": "546",
+              "uniqueID": "1266"
+            },
+            {
+              "identifier": "550",
+              "sequence": "1.0",
+              "value": "550",
+              "uniqueID": "1267"
+            },
+            {
+              "identifier": "608",
+              "sequence": "1.0",
+              "value": "608",
+              "uniqueID": "1268"
+            },
+            {
+              "identifier": "54",
+              "sequence": "1.0",
+              "value": "54",
+              "uniqueID": "1269"
+            },
+            {
+              "identifier": "65",
+              "sequence": "1.0",
+              "value": "65",
+              "uniqueID": "1270"
+            },
+            {
+              "identifier": "56",
+              "sequence": "1.0",
+              "value": "56",
+              "uniqueID": "1271"
+            },
+            {
+              "identifier": "536",
+              "sequence": "1.0",
+              "value": "536",
+              "uniqueID": "1272"
+            },
+            {
+              "identifier": "524",
+              "sequence": "1.0",
+              "value": "524",
+              "uniqueID": "1273"
+            },
+            {
+              "identifier": "609",
+              "sequence": "1.0",
+              "value": "609",
+              "uniqueID": "1274"
+            },
+            {
+              "identifier": "55",
+              "sequence": "1.0",
+              "value": "55",
+              "uniqueID": "1275"
+            },
+            {
+              "identifier": "513",
+              "sequence": "1.0",
+              "value": "513",
+              "uniqueID": "1278"
+            },
+            {
+              "identifier": "660",
+              "sequence": "1.0",
+              "value": "660",
+              "uniqueID": "1279"
+            },
+            {
+              "identifier": "505",
+              "sequence": "1.0",
+              "value": "505",
+              "uniqueID": "1280"
+            },
+            {
+              "identifier": "661",
+              "sequence": "1.0",
+              "value": "661",
+              "uniqueID": "1281"
+            },
+            {
+              "identifier": "655",
+              "sequence": "1.0",
+              "value": "655",
+              "uniqueID": "1282"
+            },
+            {
+              "identifier": "656",
+              "sequence": "1.0",
+              "value": "656",
+              "uniqueID": "1283"
+            },
+            {
+              "identifier": "662",
+              "sequence": "1.0",
+              "value": "662",
+              "uniqueID": "1284"
+            },
+            {
+              "identifier": "515",
+              "sequence": "1.0",
+              "value": "515",
+              "uniqueID": "1285"
+            },
+            {
+              "identifier": "663",
+              "sequence": "1.0",
+              "value": "663",
+              "uniqueID": "1287"
+            },
+            {
+              "identifier": "549",
+              "sequence": "1.0",
+              "value": "549",
+              "uniqueID": "1289"
+            },
+            {
+              "identifier": "620",
+              "sequence": "1.0",
+              "value": "620",
+              "uniqueID": "1290"
+            },
+            {
+              "identifier": "548",
+              "sequence": "1.0",
+              "value": "548",
+              "uniqueID": "1291"
+            },
+            {
+              "identifier": "543",
+              "sequence": "1.0",
+              "value": "543",
+              "uniqueID": "1292"
+            },
+            {
+              "identifier": "460",
+              "sequence": "1.0",
+              "value": "460",
+              "uniqueID": "1293"
+            },
+            {
+              "identifier": "526",
+              "sequence": "1.0",
+              "value": "526",
+              "uniqueID": "1294"
+            },
+            {
+              "identifier": "659",
+              "sequence": "1.0",
+              "value": "659",
+              "uniqueID": "1295"
+            },
+            {
+              "identifier": "416",
+              "sequence": "1.0",
+              "value": "416",
+              "uniqueID": "1296"
+            },
+            {
+              "identifier": "658",
+              "sequence": "1.0",
+              "value": "658",
+              "uniqueID": "1297"
+            },
+            {
+              "identifier": "554",
+              "sequence": "1.0",
+              "value": "554",
+              "uniqueID": "1298"
+            },
+            {
+              "identifier": "615",
+              "sequence": "1.0",
+              "value": "615",
+              "uniqueID": "1299"
+            },
+            {
+              "identifier": "555",
+              "sequence": "1.0",
+              "value": "555",
+              "uniqueID": "1300"
+            },
+            {
+              "identifier": "404",
+              "sequence": "1.0",
+              "value": "404",
+              "uniqueID": "1301"
+            },
+            {
+              "identifier": "525",
+              "sequence": "1.0",
+              "value": "525",
+              "uniqueID": "1302"
+            },
+            {
+              "identifier": "610",
+              "sequence": "1.0",
+              "value": "610",
+              "uniqueID": "1303"
+            },
+            {
+              "identifier": "556",
+              "sequence": "1.0",
+              "value": "556",
+              "uniqueID": "1304"
+            },
+            {
+              "identifier": "537",
+              "sequence": "1.0",
+              "value": "537",
+              "uniqueID": "1305"
+            },
+            {
+              "identifier": "514",
+              "sequence": "1.0",
+              "value": "514",
+              "uniqueID": "1306"
+            },
+            {
+              "identifier": "619",
+              "sequence": "1.0",
+              "value": "619",
+              "uniqueID": "1308"
+            },
+            {
+              "identifier": "611",
+              "sequence": "1.0",
+              "value": "611",
+              "uniqueID": "1309"
+            },
+            {
+              "identifier": "630",
+              "sequence": "1.0",
+              "value": "630",
+              "uniqueID": "1310"
+            },
+            {
+              "identifier": "518",
+              "sequence": "1.0",
+              "value": "518",
+              "uniqueID": "1311"
+            },
+            {
+              "identifier": "406",
+              "sequence": "1.0",
+              "value": "406",
+              "uniqueID": "1312"
+            },
+            {
+              "identifier": "650",
+              "sequence": "1.0",
+              "value": "650",
+              "uniqueID": "1313"
+            },
+            {
+              "identifier": "653",
+              "sequence": "1.0",
+              "value": "653",
+              "uniqueID": "1314"
+            },
+            {
+              "identifier": "470",
+              "sequence": "1.0",
+              "value": "470",
+              "uniqueID": "1315"
+            },
+            {
+              "identifier": "664",
+              "sequence": "1.0",
+              "value": "664",
+              "uniqueID": "1316"
+            },
+            {
+              "identifier": "681",
+              "sequence": "1.0",
+              "value": "681",
+              "uniqueID": "1317"
+            },
+            {
+              "identifier": "538",
+              "sequence": "1.0",
+              "value": "538",
+              "uniqueID": "1319"
+            },
+            {
+              "identifier": "680",
+              "sequence": "1.0",
+              "value": "680",
+              "uniqueID": "1321"
+            },
+            {
+              "identifier": "444",
+              "sequence": "1.0",
+              "value": "444",
+              "uniqueID": "1322"
+            },
+            {
+              "identifier": "540",
+              "sequence": "1.0",
+              "value": "540",
+              "uniqueID": "1324"
+            },
+            {
+              "identifier": "665",
+              "sequence": "1.0",
+              "value": "665",
+              "uniqueID": "1325"
+            },
+            {
+              "identifier": "465",
+              "sequence": "1.0",
+              "value": "465",
+              "uniqueID": "1326"
+            },
+            {
+              "identifier": "667",
+              "sequence": "1.0",
+              "value": "667",
+              "uniqueID": "1327"
+            },
+            {
+              "identifier": "640",
+              "sequence": "1.0",
+              "value": "640",
+              "uniqueID": "1328"
+            },
+            {
+              "identifier": "480",
+              "sequence": "1.0",
+              "value": "480",
+              "uniqueID": "1331"
+            },
+            {
+              "identifier": "481",
+              "sequence": "1.0",
+              "value": "481",
+              "uniqueID": "1332"
+            },
+            {
+              "identifier": "616",
+              "sequence": "1.0",
+              "value": "616",
+              "uniqueID": "1333"
+            },
+            {
+              "identifier": "668",
+              "sequence": "1.0",
+              "value": "668",
+              "uniqueID": "1335"
+            },
+            {
+              "identifier": "539",
+              "sequence": "1.0",
+              "value": "539",
+              "uniqueID": "1336"
+            },
+            {
+              "identifier": "631",
+              "sequence": "1.0",
+              "value": "631",
+              "uniqueID": "1337"
+            },
+            {
+              "identifier": "506",
+              "sequence": "1.0",
+              "value": "506",
+              "uniqueID": "1338"
+            },
+            {
+              "identifier": "669",
+              "sequence": "1.0",
+              "value": "669",
+              "uniqueID": "1339"
+            },
+            {
+              "identifier": "670",
+              "sequence": "1.0",
+              "value": "670",
+              "uniqueID": "1340"
+            },
+            {
+              "identifier": "433",
+              "sequence": "1.0",
+              "value": "433",
+              "uniqueID": "1341"
+            },
+            {
+              "identifier": "690",
+              "sequence": "1.0",
+              "value": "690",
+              "uniqueID": "1342"
+            },
+            {
+              "identifier": "672",
+              "sequence": "1.0",
+              "value": "672",
+              "uniqueID": "1343"
+            },
+            {
+              "identifier": "675",
+              "sequence": "1.0",
+              "value": "675",
+              "uniqueID": "1344"
+            },
+            {
+              "identifier": "691",
+              "sequence": "1.0",
+              "value": "691",
+              "uniqueID": "1346"
+            },
+            {
+              "identifier": "674",
+              "sequence": "1.0",
+              "value": "674",
+              "uniqueID": "1347"
+            },
+            {
+              "identifier": "693",
+              "sequence": "1.0",
+              "value": "693",
+              "uniqueID": "1348"
+            },
+            {
+              "identifier": "560",
+              "sequence": "1.0",
+              "value": "560",
+              "uniqueID": "1349"
+            },
+            {
+              "identifier": "673",
+              "sequence": "1.0",
+              "value": "673",
+              "uniqueID": "1350"
+            },
+            {
+              "identifier": "677",
+              "sequence": "1.0",
+              "value": "677",
+              "uniqueID": "1351"
+            },
+            {
+              "identifier": "676",
+              "sequence": "1.0",
+              "value": "676",
+              "uniqueID": "1352"
+            },
+            {
+              "identifier": "632",
+              "sequence": "1.0",
+              "value": "632",
+              "uniqueID": "1353"
+            },
+            {
+              "identifier": "685",
+              "sequence": "1.0",
+              "value": "685",
+              "uniqueID": "1354"
+            },
+            {
+              "identifier": "531",
+              "sequence": "1.0",
+              "value": "531",
+              "uniqueID": "1355"
+            },
+            {
+              "identifier": "679",
+              "sequence": "1.0",
+              "value": "679",
+              "uniqueID": "1356"
+            },
+            {
+              "identifier": "614",
+              "sequence": "1.0",
+              "value": "614",
+              "uniqueID": "1357"
+            },
+            {
+              "identifier": "635",
+              "sequence": "1.0",
+              "value": "635",
+              "uniqueID": "1358"
+            },
+            {
+              "identifier": "621",
+              "sequence": "1.0",
+              "value": "621",
+              "uniqueID": "1360"
+            },
+            {
+              "identifier": "649",
+              "sequence": "1.0",
+              "value": "649",
+              "uniqueID": "1361"
+            },
+            {
+              "identifier": "648",
+              "sequence": "1.0",
+              "value": "648",
+              "uniqueID": "1362"
+            },
+            {
+              "identifier": "646",
+              "sequence": "1.0",
+              "value": "646",
+              "uniqueID": "1363"
+            },
+            {
+              "identifier": "492",
+              "sequence": "1.0",
+              "value": "492",
+              "uniqueID": "1364"
+            },
+            {
+              "identifier": "695",
+              "sequence": "1.0",
+              "value": "695",
+              "uniqueID": "1365"
+            },
+            {
+              "identifier": "482",
+              "sequence": "1.0",
+              "value": "482",
+              "uniqueID": "1366"
+            },
+            {
+              "identifier": "335",
+              "sequence": "1.0",
+              "value": "335",
+              "uniqueID": "1368"
+            },
+            {
+              "identifier": "567",
+              "sequence": "1.0",
+              "value": "567",
+              "uniqueID": "1369"
+            },
+            {
+              "identifier": "569",
+              "sequence": "1.0",
+              "value": "569",
+              "uniqueID": "1370"
+            },
+            {
+              "identifier": "568",
+              "sequence": "1.0",
+              "value": "568",
+              "uniqueID": "1371"
+            },
+            {
+              "identifier": "519",
+              "sequence": "1.0",
+              "value": "519",
+              "uniqueID": "1372"
+            },
+            {
+              "identifier": "618",
+              "sequence": "1.0",
+              "value": "618",
+              "uniqueID": "1373"
+            },
+            {
+              "identifier": "644",
+              "sequence": "1.0",
+              "value": "644",
+              "uniqueID": "1374"
+            },
+            {
+              "identifier": "565",
+              "sequence": "1.0",
+              "value": "565",
+              "uniqueID": "1375"
+            },
+            {
+              "identifier": "617",
+              "sequence": "1.0",
+              "value": "617",
+              "uniqueID": "1376"
+            },
+            {
+              "identifier": "643",
+              "sequence": "1.0",
+              "value": "643",
+              "uniqueID": "1377"
+            },
+            {
+              "identifier": "645",
+              "sequence": "1.0",
+              "value": "645",
+              "uniqueID": "1378"
+            },
+            {
+              "identifier": "647",
+              "sequence": "1.0",
+              "value": "647",
+              "uniqueID": "1379"
+            },
+            {
+              "identifier": "678",
+              "sequence": "1.0",
+              "value": "678",
+              "uniqueID": "1381"
+            },
+            {
+              "identifier": "562",
+              "sequence": "1.0",
+              "value": "562",
+              "uniqueID": "1395"
+            },
+            {
+              "identifier": "457",
+              "sequence": "1.0",
+              "value": "457",
+              "uniqueID": "1396"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "sold in stores",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "1151",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "freeshippingeligible",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "freeshippingeligible-15414",
+              "sequence": "0.0",
+              "unitID": "yes",
+              "value": "yes",
+              "uniqueID": "313508"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "0.0",
+          "storeDisplay": "false",
+          "name": "free-shipping-eligible",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1528",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "Promotion",
+          "attribute.natural": "[\"Free Shipping\",\"Sale\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "Free Shipping",
+              "sequence": "1.0",
+              "unitID": "Shipping",
+              "value": "Free Shipping",
+              "uniqueID": "1174"
+            },
+            {
+              "identifier": "Sale",
+              "sequence": "1.0",
+              "unitID": "Sale",
+              "value": "Sale",
+              "uniqueID": "1173"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "true",
+          "searchable": "true",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "Promotion",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "1054",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "Rating",
+          "attribute.natural": "[\"4\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "4",
+              "sequence": "1.0",
+              "value": "4",
+              "uniqueID": "1170"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "Rating",
+          "facetable": "true",
+          "comparable": "false",
+          "uniqueID": "1053",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "ShippingType",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "Free Standard Ground Shipping",
+              "sequence": "1.0",
+              "unitID": "Shipping",
+              "value": "Free Standard Ground Shipping",
+              "uniqueID": "1164"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "ShippingType",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1052",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "Badge",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "On Sale",
+              "sequence": "1.0",
+              "unitID": "Sale",
+              "value": "On Sale",
+              "uniqueID": "1155"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "1.0",
+          "storeDisplay": "true",
+          "name": "Badge",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "1051",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-drivesize",
+          "attribute.natural": "[\"1 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-drivesize-15414",
+              "sequence": "0.0",
+              "unitID": "INH",
+              "value": "1 in",
+              "uniqueID": "6593042"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "1.0",
+          "storeDisplay": "false",
+          "name": "Drive Size",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10764",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxrpm",
+          "attribute.natural": "[\"5,000\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxrpm-15414",
+              "sequence": "0.0",
+              "value": "5,000",
+              "uniqueID": "6270527"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "2.0",
+          "storeDisplay": "false",
+          "name": "Max. RPM",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10763",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-impactsperminute",
+          "attribute.natural": "[\"830\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-impactsperminute-15414",
+              "sequence": "0.0",
+              "value": "830",
+              "uniqueID": "1837002"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "3.0",
+          "storeDisplay": "false",
+          "name": "Impacts Per Minute",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11240",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxreversetorque",
+          "attribute.natural": "[\"1,475 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxreversetorque-15414",
+              "sequence": "0.0",
+              "value": "1,475 ft&#45;lbs.",
+              "uniqueID": "6593044"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "4.0",
+          "storeDisplay": "false",
+          "name": "Max. Reverse Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11238",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxforwardtorque",
+          "attribute.natural": "[\"900 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxforwardtorque-15414",
+              "sequence": "0.0",
+              "value": "900 ft&#45;lbs.",
+              "uniqueID": "6593043"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "5.0",
+          "storeDisplay": "false",
+          "name": "Max. Forward Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11239",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-minworkingtorque",
+          "attribute.natural": "[\"100 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-minworkingtorque-15414",
+              "sequence": "0.0",
+              "value": "100 ft&#45;lbs.",
+              "uniqueID": "6593047"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "6.0",
+          "storeDisplay": "false",
+          "name": "Min. Working Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11236",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-maxworkingtorque",
+          "attribute.natural": "[\"900 ft&#45;lbs.\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-maxworkingtorque-15414",
+              "sequence": "0.0",
+              "value": "900 ft&#45;lbs.",
+              "uniqueID": "6593045"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "7.0",
+          "storeDisplay": "false",
+          "name": "Max. Working Torque",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11237",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-airconsumption",
+          "attribute.natural": "[\"10 cfm\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-airconsumption-15414",
+              "sequence": "0.0",
+              "unitID": "cfm",
+              "value": "10 cfm",
+              "uniqueID": "1837007"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "8.0",
+          "storeDisplay": "false",
+          "name": "Air Consumption",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10767",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-cfmatload",
+          "attribute.natural": "[\"37\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-cfmatload-15414",
+              "sequence": "0.0",
+              "value": "37",
+              "uniqueID": "1837004"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "9.0",
+          "storeDisplay": "false",
+          "name": "CFM at Load",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11273",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-airinletsize",
+          "attribute.natural": "[\"1/2 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-airinletsize-15414",
+              "sequence": "0.0",
+              "unitID": "inch",
+              "value": "1/2 in",
+              "uniqueID": "6593040"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "12.0",
+          "storeDisplay": "false",
+          "name": "Air Inlet Size",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10766",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-minhosesize",
+          "attribute.natural": "[\"1/2 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-minhosesize-15414",
+              "sequence": "0.0",
+              "unitID": "inch",
+              "value": "1/2 in",
+              "uniqueID": "6593046"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "14.0",
+          "storeDisplay": "false",
+          "name": "Min. Hose Size",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10761",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-variablespeed",
+          "attribute.natural": "[\"Y\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-variablespeed-15414",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "1836992"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "15.0",
+          "storeDisplay": "false",
+          "name": "Variable Speed",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10759",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-reversible",
+          "attribute.natural": "[\"Y\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-reversible-15414",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "1836994"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "16.0",
+          "storeDisplay": "false",
+          "name": "Reversible",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10760",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-boltcapacity",
+          "attribute.natural": "[\"1.25 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-boltcapacity-15414",
+              "sequence": "0.0",
+              "unitID": "INH",
+              "value": "1.25 in",
+              "uniqueID": "6593041"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "18.0",
+          "storeDisplay": "false",
+          "name": "Bolt Capacity",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11242",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-noiselevel",
+          "attribute.natural": "[\"103.4 dB\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-noiselevel-15414",
+              "sequence": "0.0",
+              "unitID": "dB",
+              "value": "103.4 dB",
+              "uniqueID": "6593048"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "19.0",
+          "storeDisplay": "false",
+          "name": "Noise Level",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "10648",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "airtoolscompressors-toollength",
+          "attribute.natural": "[\"20.125 in\"]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "airtoolscompressors-toollength-15414",
+              "sequence": "0.0",
+              "unitID": "INH",
+              "value": "20.125 in",
+              "uniqueID": "6593049"
+            }
+          ],
+          "displayable": "true",
+          "merchandisable": "false",
+          "searchable": "true",
+          "sequence": "20.0",
+          "storeDisplay": "false",
+          "name": "Tool Length",
+          "facetable": "true",
+          "comparable": "true",
+          "uniqueID": "11235",
+          "swatchable": "false"
+        },
+        {
+          "identifier": "fsdeligible",
+          "attribute.natural": "[]",
+          "usage": "Descriptive",
+          "values": [
+            {
+              "identifier": "fsdeligible-15414",
+              "sequence": "0.0",
+              "unitID": "year",
+              "value": "Y",
+              "uniqueID": "6406313"
+            }
+          ],
+          "displayable": "false",
+          "merchandisable": "false",
+          "searchable": "false",
+          "sequence": "1000.0",
+          "storeDisplay": "false",
+          "name": "fsdEligible",
+          "facetable": "false",
+          "comparable": "false",
+          "uniqueID": "26251",
+          "swatchable": "false"
+        }
+      ]
+    }
+  ],
+  "recordSetComplete": "false",
+  "recordSetCount": 3,
+  "recordSetStartNumber": 0,
+  "recordSetTotal": 165,
+  "resourceId": "https://www.northerntool.com/search/resources/store/6970/productview/byCategory/2057?_wcf.search.filter.expr=buyable:true&_wcf.search.filter.expr=prices.offer.usd:(%3E=0.00)&catalogId=10101&orderBy=1&pageNumber=1&pageSize=3&profileName=NTE_findProductsByCategory_PDP&searchSource=E",
+  "recordSetTotalMatches": 165,
+  "resourceName": "productview",
+  "metaData": {
+    "price": "1"
+  }
+}
